@@ -39,7 +39,7 @@ Use the links below as primary entry points for understanding the product, setup
 - [GitHub Pages](https://retype.com/hosting/github-pages.md): Publish a Retype site with GitHub Pages.
 - [GitLab Pages](https://retype.com/hosting/gitlab-pages.md): Publish a Retype site with GitLab Pages.
 - [Netlify](https://retype.com/hosting/netlify.md): Publish a Retype site with Netlify.
-- [Cloudflare](https://retype.com/hosting/cloudflare.md): Publish a Retype site with Cloudflare Pages.
+- [Cloudflare](https://retype.com/hosting/cloudflare.md): Publish a Retype site with Cloudflare Workers or Cloudflare Pages.
 - [Docker](https://retype.com/hosting/docker.md): Run or deploy a Retype site using Docker.
 - [Heroku](https://retype.com/hosting/heroku.md): Deploy a Retype site to Heroku.
 - [FTP](https://retype.com/hosting/ftp.md): Deploy a Retype site via FTP.
